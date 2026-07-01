@@ -1,0 +1,12 @@
+# Persoenliche Daten nicht ins oeffentliche Repo
+portfolio.csv
+
+# Generierte Ausgaben
+*.png
+
+# Python
+__pycache__/
+*.pyc
+
+# Streamlit
+.streamlit/secrets.toml
